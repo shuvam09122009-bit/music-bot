@@ -22,4 +22,4 @@ PING_INTERVAL = int(os.getenv("PING_INTERVAL", "600"))  # seconds (10 min defaul
 # Assistant (userbot) ka username — /play chalne par bot check karta hai ki
 # yeh account group mein hai ya nahi, aur agar nahi hai to isi username se
 # (ya invite link se) join karwane ki koshish karta hai.
-ASSISTANT_USERNAME = os.getenv("ASSISTANT_USERNAME", "Mitsuriass")
+ASSISTANT_USERNAME = os.getenv("ASSISTANT_USERNAME", "sukunabotZ")
